@@ -1,0 +1,74 @@
+{
+  "hardware": {
+    "gpu_name": "NVIDIA H100 80GB HBM3",
+    "model": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+    "dtype": "float16"
+  },
+  "triton": {
+    "warmup_s": 7.88,
+    "ShareGPT": {
+      "n_requests": 64,
+      "req_rate": 16.0,
+      "median_ttft_ms": 60.08,
+      "p99_ttft_ms": 186.94,
+      "median_itl_ms": 7.3,
+      "mean_req_itl_ms": 11.71,
+      "output_tok_per_s": 1656.4,
+      "elapsed_s": 5.52
+    },
+    "Variable": {
+      "n_requests": 48,
+      "req_rate": 10.0,
+      "median_ttft_ms": 68.42,
+      "p99_ttft_ms": 145.31,
+      "median_itl_ms": 8.7,
+      "mean_req_itl_ms": 11.42,
+      "output_tok_per_s": 1976.7,
+      "elapsed_s": 6.22
+    },
+    "LongVar": {
+      "n_requests": 24,
+      "req_rate": 2.0,
+      "median_ttft_ms": 679.22,
+      "p99_ttft_ms": 1748.52,
+      "median_itl_ms": 15.31,
+      "mean_req_itl_ms": 31.16,
+      "output_tok_per_s": 415.2,
+      "elapsed_s": 14.8
+    }
+  },
+  "flashinfer": {
+    "warmup_s": 93.41,
+    "ShareGPT": {
+      "n_requests": 64,
+      "req_rate": 16.0,
+      "median_ttft_ms": 43.76,
+      "p99_ttft_ms": 90.64,
+      "median_itl_ms": 7.37,
+      "mean_req_itl_ms": 10.77,
+      "output_tok_per_s": 1654.8,
+      "elapsed_s": 5.52
+    },
+    "Variable": {
+      "n_requests": 48,
+      "req_rate": 10.0,
+      "median_ttft_ms": 60.52,
+      "p99_ttft_ms": 20287.2,
+      "median_itl_ms": 8.72,
+      "mean_req_itl_ms": 63.81,
+      "output_tok_per_s": 468.8,
+      "elapsed_s": 26.21
+    },
+    "LongVar": {
+      "n_requests": 24,
+      "req_rate": 2.0,
+      "median_ttft_ms": 469.88,
+      "p99_ttft_ms": 1327.01,
+      "median_itl_ms": 12.88,
+      "mean_req_itl_ms": 22.65,
+      "output_tok_per_s": 446.0,
+      "elapsed_s": 13.78
+    }
+  },
+  "elapsed_sec": 293.4
+}
