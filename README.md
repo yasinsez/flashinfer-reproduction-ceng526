@@ -67,5 +67,7 @@ Hugging Face into a Modal volume named `hf-cache-flashinfer`.
 
 ## AI use
 
-An AI assistant (Claude, via Claude Code) helped write and debug these scripts and the plotting
-code. The experiments were run, and every number checked against the raw JSON, by the author.
+This reproduction was done with an AI assistant (Claude, via Claude Code). The AI wrote the scripts
+and the plotting code and ran the experiments on Modal under the author's account. The author
+directed the work and reviewed the results and their differences from the paper, but has not
+reviewed every script line by line.
